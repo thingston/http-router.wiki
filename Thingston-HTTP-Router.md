@@ -29,7 +29,7 @@ $response = $requestHandler->handle($request);
 
 Like in the example above the `RequestHandlerResolver` always resolves a Route handler as an instance of `Psr\Http\Server\RequestHandlerInterface` which can be invoked to handle a Server Request instance.
 
-However a Roue Handler can be defined in some different ways:
+However a Route Handler can be defined in some different ways:
 
 * An instance of `Psr\Http\Server\RequestHandlerInterface` already;
 * Any PHP `callable`;
